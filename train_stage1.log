@@ -1,0 +1,1563 @@
+/venv/carla_modern/lib/python3.8/site-packages/torch/cuda/__init__.py:230: UserWarning: 
+NVIDIA GeForce RTX 5070 Ti with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA GeForce RTX 5070 Ti GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+🖥️  GPU DETECTED: NVIDIA GeForce RTX 5070 Ti (16.6 GB VRAM)
+⚙️  CUDA Version: 12.4
+--- Using CARLA 0.9.13 Backend (Headless) ---
+=== Starting Training (Device: cuda) ===
+
+🚀 STARTING SINGLE STAGE: Stage 1: Steering Mastery (Map: Town01)
+🚀 Initializing Environment...
+🔌 Connecting to CARLA server at 0.0.0.0:2000...
+✅ Successfully connected to CARLA Server (Attempt 1/10)
+📦 Wrapping Environment (Monitor)...
+✅ Environment Wrapped.
+🆕 Initializing fresh SAC agent (Debug: False)...
+Using cpu device
+Wrapping the env in a DummyVecEnv.
+Wrapping the env in a VecTransposeImage.
+✅ SAC Constructor Complete.
+Training Stage 1 (Goal: 200.0 reward)...
+
+🔄 reset() called
+🧹 Cleaning up actors...
+📍 Picking spawn point...
+📌 DEBUG: Using fixed spawn point #0
+🔀 Applied spawn offset: 1.35m
+📍 Selected Spawn Point: Location(x=334.138763, y=273.743317, z=0.300000)
+🥚 Attempting to spawn actor at Location(x=334.138763, y=273.743317, z=0.300000)...
+🚗 Ego-Vehicle Spawned (Maroon) with ID: 197
+⏲️ Waiting for physics stabilization...
+📡 Obstacle Sensor Attached with ID: 198
+🚁 Local BEV Camera Attached with ID: 199
+🎥 All sensors attached and ready
+🔧 Setting up Sync Manager...
+✅ Sync Manager Ready.
+⏲️ Performing initial sync tick...
+✅ Initial sync tick complete.
+🎥 Moving spectator...
+✅ Spectator moved.
+🏁 reset() returning obs
+Logging to ./outputs/stage_1/tensorboard/SAC_0
+💓 Heartbeat: Step 0
+💓 Heartbeat: Step 10
+💓 Heartbeat: Step 20
+📊 R:-0.46 | V_Lat:0.1 | Lane:0.59m | S:0.5
+💓 Heartbeat: Step 30
+💓 Heartbeat: Step 40
+💓 Heartbeat: Step 50
+📊 R:-0.70 | V_Lat:0.0 | Lane:0.59m | S:0.2
+💓 Heartbeat: Step 60
+💓 Heartbeat: Step 70
+💓 Heartbeat: Step 80
+📊 R:-0.41 | V_Lat:0.0 | Lane:0.58m | S:0.8
+💓 Heartbeat: Step 90
+💓 Heartbeat: Step 100
+💓 Heartbeat: Step 110
+💓 Heartbeat: Step 120
+💓 Heartbeat: Step 130
+📊 R:-0.52 | V_Lat:0.0 | Lane:0.56m | S:0.0
+📊 R:-0.49 | V_Lat:0.1 | Lane:0.56m | S:0.2
+📊 R:-0.49 | V_Lat:0.0 | Lane:0.56m | S:0.3
+💓 Heartbeat: Step 140
+📊 R:-0.38 | V_Lat:0.1 | Lane:0.56m | S:1.0
+💓 Heartbeat: Step 150
+📊 R:-0.69 | V_Lat:0.0 | Lane:0.55m | S:0.2
+💓 Heartbeat: Step 160
+📊 R:0.31 | V_Lat:0.1 | Lane:0.55m | S:2.2
+💓 Heartbeat: Step 170
+💓 Heartbeat: Step 180
+💓 Heartbeat: Step 190
+💓 Heartbeat: Step 200
+📊 R:-0.71 | V_Lat:0.0 | Lane:0.58m | S:0.1
+💓 Heartbeat: Step 210
+📊 R:-0.52 | V_Lat:0.0 | Lane:0.58m | S:0.1
+💓 Heartbeat: Step 220
+📊 R:0.20 | V_Lat:0.1 | Lane:0.58m | S:1.5
+💓 Heartbeat: Step 230
+💓 Heartbeat: Step 240
+📊 R:-0.47 | V_Lat:0.1 | Lane:0.57m | S:0.4
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.57m | S:0.0
+📊 R:-0.69 | V_Lat:0.0 | Lane:0.57m | S:0.3
+💓 Heartbeat: Step 250
+📊 R:0.16 | V_Lat:0.1 | Lane:0.57m | S:1.2
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.56m | S:0.3
+💓 Heartbeat: Step 260
+💓 Heartbeat: Step 270
+📊 R:-0.73 | V_Lat:0.0 | Lane:0.56m | S:0.0
+💓 Heartbeat: Step 280
+💓 Heartbeat: Step 290
+💓 Heartbeat: Step 300
+💓 Heartbeat: Step 310
+💓 Heartbeat: Step 320
+💓 Heartbeat: Step 330
+💓 Heartbeat: Step 340
+💓 Heartbeat: Step 350
+📊 R:-0.64 | V_Lat:0.1 | Lane:0.58m | S:0.6
+📊 R:0.14 | V_Lat:0.1 | Lane:0.58m | S:1.1
+💓 Heartbeat: Step 360
+💓 Heartbeat: Step 370
+📊 R:0.16 | V_Lat:0.0 | Lane:0.59m | S:1.3
+💓 Heartbeat: Step 380
+💓 Heartbeat: Step 390
+📊 R:-0.63 | V_Lat:0.1 | Lane:0.60m | S:0.7
+💓 Heartbeat: Step 400
+💓 Heartbeat: Step 410
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.59m | S:0.2
+💓 Heartbeat: Step 420
+💓 Heartbeat: Step 430
+📊 R:-0.69 | V_Lat:0.0 | Lane:0.60m | S:0.3
+💓 Heartbeat: Step 440
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.60m | S:0.2
+💓 Heartbeat: Step 450
+📊 R:-0.54 | V_Lat:0.0 | Lane:0.59m | S:0.0
+📊 R:-0.68 | V_Lat:0.0 | Lane:0.59m | S:0.4
+💓 Heartbeat: Step 460
+📊 R:0.29 | V_Lat:0.2 | Lane:0.59m | S:2.1
+💓 Heartbeat: Step 470
+📊 R:-0.45 | V_Lat:0.1 | Lane:0.59m | S:0.6
+💓 Heartbeat: Step 480
+📊 R:-0.49 | V_Lat:0.0 | Lane:0.60m | S:0.3
+💓 Heartbeat: Step 490
+💓 Heartbeat: Step 500
+✨ Lane Stability Achieved at step 501!
+💓 Heartbeat: Step 510
+💓 Heartbeat: Step 520
+📊 R:-0.43 | V_Lat:0.1 | Lane:0.59m | S:0.7
+💓 Heartbeat: Step 530
+💓 Heartbeat: Step 540
+📊 R:0.22 | V_Lat:0.1 | Lane:0.59m | S:1.7
+💓 Heartbeat: Step 550
+📊 R:-0.43 | V_Lat:0.1 | Lane:0.59m | S:0.7
+💓 Heartbeat: Step 560
+📊 R:-0.73 | V_Lat:0.0 | Lane:0.59m | S:0.0
+💓 Heartbeat: Step 570
+💓 Heartbeat: Step 580
+💓 Heartbeat: Step 590
+💓 Heartbeat: Step 600
+📊 R:0.21 | V_Lat:0.0 | Lane:0.59m | S:1.6
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.59m | S:0.0
+💓 Heartbeat: Step 610
+💓 Heartbeat: Step 620
+📊 R:-0.54 | V_Lat:0.0 | Lane:0.59m | S:0.0
+💓 Heartbeat: Step 630
+💓 Heartbeat: Step 640
+📊 R:-0.73 | V_Lat:0.0 | Lane:0.59m | S:0.1
+💓 Heartbeat: Step 650
+💓 Heartbeat: Step 660
+📊 R:-0.54 | V_Lat:0.0 | Lane:0.60m | S:0.0
+💓 Heartbeat: Step 670
+💓 Heartbeat: Step 680
+💓 Heartbeat: Step 690
+💓 Heartbeat: Step 700
+📊 R:-0.70 | V_Lat:0.0 | Lane:0.60m | S:0.2
+💓 Heartbeat: Step 710
+💓 Heartbeat: Step 720
+💓 Heartbeat: Step 730
+💓 Heartbeat: Step 740
+💓 Heartbeat: Step 750
+📊 R:0.24 | V_Lat:0.1 | Lane:0.59m | S:1.8
+💓 Heartbeat: Step 760
+📊 R:0.21 | V_Lat:0.1 | Lane:0.59m | S:1.6
+📊 R:0.26 | V_Lat:0.2 | Lane:0.59m | S:1.9
+💓 Heartbeat: Step 770
+📊 R:-0.65 | V_Lat:0.0 | Lane:0.59m | S:0.6
+💓 Heartbeat: Step 780
+📊 R:0.31 | V_Lat:0.2 | Lane:0.60m | S:2.2
+💓 Heartbeat: Step 790
+📊 R:-0.72 | V_Lat:0.0 | Lane:0.60m | S:0.1
+💓 Heartbeat: Step 800
+💓 Heartbeat: Step 810
+💓 Heartbeat: Step 820
+📊 R:0.40 | V_Lat:0.5 | Lane:0.60m | S:2.8
+💓 Heartbeat: Step 830
+📊 R:-0.73 | V_Lat:0.0 | Lane:0.58m | S:0.0
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.58m | S:0.0
+💓 Heartbeat: Step 840
+📊 R:-0.49 | V_Lat:0.0 | Lane:0.58m | S:0.3
+💓 Heartbeat: Step 850
+📊 R:0.32 | V_Lat:0.1 | Lane:0.58m | S:2.3
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.58m | S:0.0
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.58m | S:0.0
+💓 Heartbeat: Step 860
+💓 Heartbeat: Step 870
+💓 Heartbeat: Step 880
+📊 R:0.22 | V_Lat:0.0 | Lane:0.57m | S:1.7
+💓 Heartbeat: Step 890
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.58m | S:0.0
+💓 Heartbeat: Step 900
+📊 R:-0.49 | V_Lat:0.0 | Lane:0.58m | S:0.3
+📊 R:-0.73 | V_Lat:0.0 | Lane:0.58m | S:0.0
+💓 Heartbeat: Step 910
+📊 R:-0.69 | V_Lat:0.0 | Lane:0.58m | S:0.3
+💓 Heartbeat: Step 920
+💓 Heartbeat: Step 930
+💓 Heartbeat: Step 940
+💓 Heartbeat: Step 950
+📊 R:-0.52 | V_Lat:0.0 | Lane:0.53m | S:0.0
+💓 Heartbeat: Step 960
+💓 Heartbeat: Step 970
+💓 Heartbeat: Step 980
+💓 Heartbeat: Step 990
+📊 R:0.37 | V_Lat:0.2 | Lane:0.55m | S:2.6
+💓 Heartbeat: Step 1000
+💓 Heartbeat: Step 1010
+💓 Heartbeat: Step 1020
+💓 Heartbeat: Step 1030
+💓 Heartbeat: Step 1040
+💓 Heartbeat: Step 1050
+💓 Heartbeat: Step 1060
+💓 Heartbeat: Step 1070
+📊 R:0.20 | V_Lat:0.1 | Lane:0.58m | S:1.5
+💓 Heartbeat: Step 1080
+📊 R:-0.71 | V_Lat:0.0 | Lane:0.58m | S:0.2
+📊 R:-0.42 | V_Lat:0.0 | Lane:0.58m | S:0.7
+💓 Heartbeat: Step 1090
+💓 Heartbeat: Step 1100
+💓 Heartbeat: Step 1110
+📊 R:0.40 | V_Lat:0.4 | Lane:0.55m | S:2.8
+💓 Heartbeat: Step 1120
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.55m | S:0.0
+💓 Heartbeat: Step 1130
+💓 Heartbeat: Step 1140
+💓 Heartbeat: Step 1150
+💓 Heartbeat: Step 1160
+📊 R:-0.71 | V_Lat:0.0 | Lane:0.55m | S:0.1
+💓 Heartbeat: Step 1170
+💓 Heartbeat: Step 1180
+📊 R:-0.06 | V_Lat:0.0 | Lane:0.56m | S:1.1
+💓 Heartbeat: Step 1190
+💓 Heartbeat: Step 1200
+📊 R:-0.58 | V_Lat:0.1 | Lane:0.56m | S:1.0
+💓 Heartbeat: Step 1210
+💓 Heartbeat: Step 1220
+💓 Heartbeat: Step 1230
+💓 Heartbeat: Step 1240
+💓 Heartbeat: Step 1250
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.56m | S:0.3
+📊 R:-0.62 | V_Lat:0.1 | Lane:0.56m | S:0.7
+💓 Heartbeat: Step 1260
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.56m | S:0.3
+💓 Heartbeat: Step 1270
+💓 Heartbeat: Step 1280
+💓 Heartbeat: Step 1290
+💓 Heartbeat: Step 1300
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.55m | S:0.3
+📊 R:-0.69 | V_Lat:0.0 | Lane:0.55m | S:0.2
+💓 Heartbeat: Step 1310
+📊 R:-0.52 | V_Lat:0.0 | Lane:0.54m | S:0.0
+💓 Heartbeat: Step 1320
+📊 R:-0.43 | V_Lat:0.1 | Lane:0.54m | S:0.6
+💓 Heartbeat: Step 1330
+📊 R:-0.38 | V_Lat:0.0 | Lane:0.54m | S:0.9
+📊 R:-0.60 | V_Lat:0.1 | Lane:0.54m | S:0.8
+💓 Heartbeat: Step 1340
+💓 Heartbeat: Step 1350
+📊 R:-0.46 | V_Lat:0.1 | Lane:0.54m | S:0.4
+💓 Heartbeat: Step 1360
+💓 Heartbeat: Step 1370
+💓 Heartbeat: Step 1380
+📊 R:0.22 | V_Lat:0.1 | Lane:0.49m | S:1.5
+💓 Heartbeat: Step 1390
+📊 R:-0.41 | V_Lat:0.0 | Lane:0.49m | S:0.6
+💓 Heartbeat: Step 1400
+💓 Heartbeat: Step 1410
+📊 R:-0.47 | V_Lat:0.0 | Lane:0.49m | S:0.3
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.49m | S:0.2
+💓 Heartbeat: Step 1420
+💓 Heartbeat: Step 1430
+💓 Heartbeat: Step 1440
+💓 Heartbeat: Step 1450
+📊 R:-0.47 | V_Lat:0.0 | Lane:0.47m | S:0.2
+📊 R:-0.51 | V_Lat:0.0 | Lane:0.47m | S:0.0
+💓 Heartbeat: Step 1460
+💓 Heartbeat: Step 1470
+📊 R:0.53 | V_Lat:0.3 | Lane:0.48m | S:3.5
+📊 R:0.09 | V_Lat:0.4 | Lane:0.48m | S:2.0
+💓 Heartbeat: Step 1480
+📊 R:0.32 | V_Lat:0.0 | Lane:0.49m | S:2.2
+📊 R:0.18 | V_Lat:0.0 | Lane:0.49m | S:1.3
+💓 Heartbeat: Step 1490
+📊 R:-0.51 | V_Lat:0.0 | Lane:0.48m | S:0.0
+💓 Heartbeat: Step 1500
+💓 Heartbeat: Step 1510
+💓 Heartbeat: Step 1520
+📊 R:0.21 | V_Lat:0.0 | Lane:0.49m | S:1.4
+💓 Heartbeat: Step 1530
+📊 R:0.02 | V_Lat:0.0 | Lane:0.49m | S:1.5
+💓 Heartbeat: Step 1540
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.49m | S:0.2
+💓 Heartbeat: Step 1550
+📊 R:-0.46 | V_Lat:0.0 | Lane:0.49m | S:0.3
+💓 Heartbeat: Step 1560
+💓 Heartbeat: Step 1570
+💓 Heartbeat: Step 1580
+💓 Heartbeat: Step 1590
+💓 Heartbeat: Step 1600
+💓 Heartbeat: Step 1610
+💓 Heartbeat: Step 1620
+📊 R:0.16 | V_Lat:0.0 | Lane:0.45m | S:1.1
+💓 Heartbeat: Step 1630
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.45m | S:0.0
+💓 Heartbeat: Step 1640
+💓 Heartbeat: Step 1650
+💓 Heartbeat: Step 1660
+📊 R:-0.67 | V_Lat:0.0 | Lane:0.44m | S:0.2
+💓 Heartbeat: Step 1670
+📊 R:-0.23 | V_Lat:0.2 | Lane:0.44m | S:1.5
+💓 Heartbeat: Step 1680
+📊 R:-0.46 | V_Lat:0.1 | Lane:0.43m | S:0.3
+💓 Heartbeat: Step 1690
+📊 R:-0.38 | V_Lat:0.0 | Lane:0.43m | S:0.8
+💓 Heartbeat: Step 1700
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.43m | S:0.0
+💓 Heartbeat: Step 1710
+💓 Heartbeat: Step 1720
+📊 R:-0.47 | V_Lat:0.1 | Lane:0.43m | S:0.2
+💓 Heartbeat: Step 1730
+💓 Heartbeat: Step 1740
+📊 R:-0.45 | V_Lat:0.0 | Lane:0.42m | S:0.3
+💓 Heartbeat: Step 1750
+📊 R:-0.66 | V_Lat:0.1 | Lane:0.42m | S:0.2
+💓 Heartbeat: Step 1760
+📊 R:0.17 | V_Lat:0.2 | Lane:0.42m | S:1.1
+💓 Heartbeat: Step 1770
+💓 Heartbeat: Step 1780
+📊 R:-0.66 | V_Lat:0.0 | Lane:0.41m | S:0.2
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.41m | S:0.0
+💓 Heartbeat: Step 1790
+💓 Heartbeat: Step 1800
+📊 R:-0.49 | V_Lat:0.0 | Lane:0.41m | S:0.0
+💓 Heartbeat: Step 1810
+💓 Heartbeat: Step 1820
+💓 Heartbeat: Step 1830
+💓 Heartbeat: Step 1840
+💓 Heartbeat: Step 1850
+💓 Heartbeat: Step 1860
+💓 Heartbeat: Step 1870
+💓 Heartbeat: Step 1880
+📊 R:0.51 | V_Lat:0.1 | Lane:0.31m | S:3.1
+📊 R:0.52 | V_Lat:0.1 | Lane:0.31m | S:3.2
+💓 Heartbeat: Step 1890
+💓 Heartbeat: Step 1900
+💓 Heartbeat: Step 1910
+💓 Heartbeat: Step 1920
+💓 Heartbeat: Step 1930
+📊 R:0.46 | V_Lat:0.1 | Lane:0.31m | S:2.8
+💓 Heartbeat: Step 1940
+💓 Heartbeat: Step 1950
+💓 Heartbeat: Step 1960
+💓 Heartbeat: Step 1970
+💓 Heartbeat: Step 1980
+💓 Heartbeat: Step 1990
+💓 Heartbeat: Step 2000
+💓 Heartbeat: Step 2010
+💓 Heartbeat: Step 2020
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.36m | S:0.0
+📊 R:-0.68 | V_Lat:0.0 | Lane:0.36m | S:0.0
+💓 Heartbeat: Step 2030
+💓 Heartbeat: Step 2040
+💓 Heartbeat: Step 2050
+💓 Heartbeat: Step 2060
+📊 R:-0.44 | V_Lat:0.0 | Lane:0.36m | S:0.3
+💓 Heartbeat: Step 2070
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.37m | S:0.0
+💓 Heartbeat: Step 2080
+💓 Heartbeat: Step 2090
+💓 Heartbeat: Step 2100
+💓 Heartbeat: Step 2110
+💓 Heartbeat: Step 2120
+📊 R:0.25 | V_Lat:0.1 | Lane:0.36m | S:1.5
+📊 R:0.74 | V_Lat:0.2 | Lane:0.36m | S:4.7
+💓 Heartbeat: Step 2130
+💓 Heartbeat: Step 2140
+📊 R:0.76 | V_Lat:0.0 | Lane:0.33m | S:4.8
+📊 R:0.81 | V_Lat:0.1 | Lane:0.33m | S:5.1
+💓 Heartbeat: Step 2150
+💓 Heartbeat: Step 2160
+📊 R:0.40 | V_Lat:0.1 | Lane:0.37m | S:2.5
+💓 Heartbeat: Step 2170
+💓 Heartbeat: Step 2180
+📊 R:-0.58 | V_Lat:0.1 | Lane:0.36m | S:0.7
+💓 Heartbeat: Step 2190
+💓 Heartbeat: Step 2200
+💓 Heartbeat: Step 2210
+📊 R:0.18 | V_Lat:0.1 | Lane:0.36m | S:1.1
+💓 Heartbeat: Step 2220
+💓 Heartbeat: Step 2230
+💓 Heartbeat: Step 2240
+💓 Heartbeat: Step 2250
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.37m | S:0.0
+💓 Heartbeat: Step 2260
+📊 R:-0.34 | V_Lat:0.0 | Lane:0.37m | S:0.9
+💓 Heartbeat: Step 2270
+📊 R:0.47 | V_Lat:0.4 | Lane:0.36m | S:3.0
+💓 Heartbeat: Step 2280
+📊 R:1.50 | V_Lat:2.0 | Lane:0.48m | S:9.9
+💓 Heartbeat: Step 2290
+📊 R:0.95 | V_Lat:1.4 | Lane:0.58m | S:6.6
+💓 Heartbeat: Step 2300
+📊 R:1.25 | V_Lat:2.4 | Lane:0.68m | S:9.3
+💓 Heartbeat: Step 2310
+💓 Heartbeat: Step 2320
+💓 Heartbeat: Step 2330
+📊 R:0.13 | V_Lat:0.2 | Lane:0.77m | S:1.4
+💓 Heartbeat: Step 2340
+💓 Heartbeat: Step 2350
+💓 Heartbeat: Step 2360
+📊 R:0.32 | V_Lat:0.7 | Lane:0.81m | S:2.7
+💓 Heartbeat: Step 2370
+💓 Heartbeat: Step 2380
+📊 R:0.22 | V_Lat:0.4 | Lane:0.82m | S:2.1
+💓 Heartbeat: Step 2390
+📊 R:-0.59 | V_Lat:0.0 | Lane:0.82m | S:0.0
+💓 Heartbeat: Step 2400
+📊 R:-0.58 | V_Lat:0.0 | Lane:0.82m | S:0.1
+💓 Heartbeat: Step 2410
+📊 R:-0.60 | V_Lat:0.0 | Lane:0.85m | S:0.0
+💓 Heartbeat: Step 2420
+💓 Heartbeat: Step 2430
+💓 Heartbeat: Step 2440
+💓 Heartbeat: Step 2450
+💓 Heartbeat: Step 2460
+💓 Heartbeat: Step 2470
+📊 R:0.05 | V_Lat:0.0 | Lane:0.87m | S:1.1
+💓 Heartbeat: Step 2480
+💓 Heartbeat: Step 2490
+📊 R:-0.76 | V_Lat:0.1 | Lane:0.88m | S:0.3
+📊 R:-0.59 | V_Lat:0.0 | Lane:0.88m | S:0.1
+💓 Heartbeat: Step 2500
+💓 Heartbeat: Step 2510
+💓 Heartbeat: Step 2520
+📊 R:-0.60 | V_Lat:0.1 | Lane:0.89m | S:0.1
+💓 Heartbeat: Step 2530
+💓 Heartbeat: Step 2540
+📊 R:0.06 | V_Lat:0.2 | Lane:0.89m | S:1.1
+💓 Heartbeat: Step 2550
+💓 Heartbeat: Step 2560
+📊 R:-0.57 | V_Lat:0.1 | Lane:0.90m | S:0.3
+💓 Heartbeat: Step 2570
+💓 Heartbeat: Step 2580
+💓 Heartbeat: Step 2590
+💓 Heartbeat: Step 2600
+💓 Heartbeat: Step 2610
+💓 Heartbeat: Step 2620
+📊 R:-0.80 | V_Lat:0.0 | Lane:0.92m | S:0.1
+💓 Heartbeat: Step 2630
+📊 R:0.18 | V_Lat:0.1 | Lane:0.93m | S:2.0
+📊 R:0.57 | V_Lat:0.2 | Lane:0.93m | S:4.6
+💓 Heartbeat: Step 2640
+💓 Heartbeat: Step 2650
+📊 R:-0.81 | V_Lat:0.0 | Lane:0.94m | S:0.0
+💓 Heartbeat: Step 2660
+📊 R:-0.62 | V_Lat:0.0 | Lane:0.95m | S:0.0
+💓 Heartbeat: Step 2670
+💓 Heartbeat: Step 2680
+💓 Heartbeat: Step 2690
+💓 Heartbeat: Step 2700
+📊 R:-0.52 | V_Lat:0.1 | Lane:0.95m | S:0.7
+💓 Heartbeat: Step 2710
+📊 R:-0.58 | V_Lat:0.0 | Lane:0.96m | S:0.3
+💓 Heartbeat: Step 2720
+💓 Heartbeat: Step 2730
+💓 Heartbeat: Step 2740
+📊 R:-0.56 | V_Lat:0.0 | Lane:0.96m | S:0.4
+💓 Heartbeat: Step 2750
+📊 R:-0.53 | V_Lat:0.1 | Lane:0.97m | S:0.6
+💓 Heartbeat: Step 2760
+📊 R:0.06 | V_Lat:0.4 | Lane:0.97m | S:1.2
+💓 Heartbeat: Step 2770
+💓 Heartbeat: Step 2780
+📊 R:-0.81 | V_Lat:0.0 | Lane:0.98m | S:0.1
+💓 Heartbeat: Step 2790
+💓 Heartbeat: Step 2800
+📊 R:0.13 | V_Lat:0.0 | Lane:0.96m | S:1.6
+💓 Heartbeat: Step 2810
+💓 Heartbeat: Step 2820
+💓 Heartbeat: Step 2830
+💓 Heartbeat: Step 2840
+📊 R:-0.82 | V_Lat:0.0 | Lane:0.99m | S:0.0
+💓 Heartbeat: Step 2850
+💓 Heartbeat: Step 2860
+📊 R:-0.50 | V_Lat:0.1 | Lane:0.99m | S:0.8
+💓 Heartbeat: Step 2870
+💓 Heartbeat: Step 2880
+📊 R:0.72 | V_Lat:1.2 | Lane:0.92m | S:5.5
+💓 Heartbeat: Step 2890
+💓 Heartbeat: Step 2900
+📊 R:-0.56 | V_Lat:0.0 | Lane:0.86m | S:0.3
+💓 Heartbeat: Step 2910
+💓 Heartbeat: Step 2920
+📊 R:0.70 | V_Lat:0.4 | Lane:0.86m | S:5.3
+📊 R:0.77 | V_Lat:0.7 | Lane:0.86m | S:5.7
+💓 Heartbeat: Step 2930
+📊 R:-0.68 | V_Lat:0.0 | Lane:0.85m | S:0.8
+📊 R:0.07 | V_Lat:0.0 | Lane:0.85m | S:1.1
+💓 Heartbeat: Step 2940
+📊 R:-0.59 | V_Lat:0.0 | Lane:0.85m | S:0.0
+📊 R:-0.79 | V_Lat:0.0 | Lane:0.85m | S:0.1
+💓 Heartbeat: Step 2950
+💓 Heartbeat: Step 2960
+💓 Heartbeat: Step 2970
+💓 Heartbeat: Step 2980
+📊 R:-0.54 | V_Lat:0.0 | Lane:0.85m | S:0.4
+💓 Heartbeat: Step 2990
+💓 Heartbeat: Step 3000
+💓 Heartbeat: Step 3010
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.90m | S:0.2
+💓 Heartbeat: Step 3020
+📊 R:0.08 | V_Lat:0.0 | Lane:0.90m | S:1.2
+💓 Heartbeat: Step 3030
+📊 R:-0.49 | V_Lat:0.1 | Lane:0.90m | S:0.8
+💓 Heartbeat: Step 3040
+💓 Heartbeat: Step 3050
+📊 R:0.14 | V_Lat:0.2 | Lane:0.93m | S:1.7
+💓 Heartbeat: Step 3060
+📊 R:0.48 | V_Lat:0.6 | Lane:0.98m | S:4.0
+💓 Heartbeat: Step 3070
+💓 Heartbeat: Step 3080
+💓 Heartbeat: Step 3090
+📊 R:0.72 | V_Lat:0.0 | Lane:1.01m | S:5.7
+📊 R:0.60 | V_Lat:0.7 | Lane:1.00m | S:4.9
+💓 Heartbeat: Step 3100
+💓 Heartbeat: Step 3110
+💓 Heartbeat: Step 3120
+📊 R:-0.57 | V_Lat:0.0 | Lane:0.99m | S:0.3
+💓 Heartbeat: Step 3130
+💓 Heartbeat: Step 3140
+💓 Heartbeat: Step 3150
+📊 R:-0.79 | V_Lat:0.0 | Lane:0.99m | S:0.3
+📊 R:-0.51 | V_Lat:0.0 | Lane:0.99m | S:0.8
+📊 R:-0.82 | V_Lat:0.0 | Lane:0.99m | S:0.0
+💓 Heartbeat: Step 3160
+💓 Heartbeat: Step 3170
+💓 Heartbeat: Step 3180
+📊 R:0.15 | V_Lat:0.1 | Lane:1.05m | S:3.3
+💓 Heartbeat: Step 3190
+💓 Heartbeat: Step 3200
+📊 R:-0.64 | V_Lat:0.0 | Lane:1.07m | S:0.0
+💓 Heartbeat: Step 3210
+📊 R:-0.56 | V_Lat:0.1 | Lane:1.07m | S:0.5
+💓 Heartbeat: Step 3220
+📊 R:-0.59 | V_Lat:0.0 | Lane:1.07m | S:0.4
+💓 Heartbeat: Step 3230
+📊 R:-0.64 | V_Lat:0.0 | Lane:1.07m | S:0.0
+💓 Heartbeat: Step 3240
+📊 R:-0.64 | V_Lat:0.0 | Lane:1.06m | S:0.0
+💓 Heartbeat: Step 3250
+💓 Heartbeat: Step 3260
+📊 R:-0.80 | V_Lat:0.0 | Lane:1.06m | S:0.3
+💓 Heartbeat: Step 3270
+📊 R:-0.52 | V_Lat:0.0 | Lane:1.07m | S:0.8
+💓 Heartbeat: Step 3280
+💓 Heartbeat: Step 3290
+💓 Heartbeat: Step 3300
+💓 Heartbeat: Step 3310
+💓 Heartbeat: Step 3320
+📊 R:0.65 | V_Lat:0.4 | Lane:1.08m | S:5.3
+💓 Heartbeat: Step 3330
+💓 Heartbeat: Step 3340
+🛑 EARLY RESET: Stuck off-road for 41 steps.
+
+🔄 reset() called
+🧹 Cleaning up actors...
+📍 Picking spawn point...
+📌 DEBUG: Using fixed spawn point #0
+🔀 Applied spawn offset: 1.18m
+📍 Selected Spawn Point: Location(x=334.313965, y=273.743317, z=0.300000)
+🥚 Attempting to spawn actor at Location(x=334.313965, y=273.743317, z=0.300000)...
+🚗 Ego-Vehicle Spawned (Maroon) with ID: 201
+⏲️ Waiting for physics stabilization...
+📡 Obstacle Sensor Attached with ID: 202
+🚁 Local BEV Camera Attached with ID: 203
+🎥 All sensors attached and ready
+🔧 Setting up Sync Manager...
+✅ Sync Manager Ready.
+⏲️ Performing initial sync tick...
+✅ Initial sync tick complete.
+🎥 Moving spectator...
+✅ Spectator moved.
+🏁 reset() returning obs
+🚗 EPISODE #1   | Reward:  134.55 | Dist:   0.0 | Spd: 134.6 | Align:   0.0 | Safety:   0.0
+💓 Heartbeat: Step 3350
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.42m | S:0.0
+💓 Heartbeat: Step 3360
+📊 R:-0.34 | V_Lat:0.0 | Lane:0.42m | S:1.0
+💓 Heartbeat: Step 3370
+📊 R:0.17 | V_Lat:0.1 | Lane:0.41m | S:1.0
+💓 Heartbeat: Step 3380
+💓 Heartbeat: Step 3390
+📊 R:0.22 | V_Lat:0.0 | Lane:0.41m | S:1.4
+💓 Heartbeat: Step 3400
+💓 Heartbeat: Step 3410
+💓 Heartbeat: Step 3420
+💓 Heartbeat: Step 3430
+📊 R:-0.46 | V_Lat:0.0 | Lane:0.43m | S:0.3
+💓 Heartbeat: Step 3440
+💓 Heartbeat: Step 3450
+📊 R:-0.56 | V_Lat:0.1 | Lane:0.44m | S:0.9
+💓 Heartbeat: Step 3460
+💓 Heartbeat: Step 3470
+📊 R:-0.45 | V_Lat:0.1 | Lane:0.45m | S:0.3
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.45m | S:0.0
+💓 Heartbeat: Step 3480
+💓 Heartbeat: Step 3490
+💓 Heartbeat: Step 3500
+💓 Heartbeat: Step 3510
+📊 R:-0.69 | V_Lat:0.0 | Lane:0.45m | S:0.1
+💓 Heartbeat: Step 3520
+📊 R:0.63 | V_Lat:0.9 | Lane:0.43m | S:4.1
+💓 Heartbeat: Step 3530
+📊 R:0.29 | V_Lat:0.2 | Lane:0.42m | S:1.9
+📊 R:0.70 | V_Lat:0.6 | Lane:0.43m | S:4.6
+💓 Heartbeat: Step 3540
+📊 R:-0.50 | V_Lat:0.0 | Lane:0.46m | S:0.0
+💓 Heartbeat: Step 3550
+💓 Heartbeat: Step 3560
+📊 R:-0.69 | V_Lat:0.0 | Lane:0.46m | S:0.1
+💓 Heartbeat: Step 3570
+📊 R:1.15 | V_Lat:0.4 | Lane:0.45m | S:7.6
+💓 Heartbeat: Step 3580
+📊 R:0.16 | V_Lat:0.2 | Lane:0.49m | S:1.2
+💓 Heartbeat: Step 3590
+💓 Heartbeat: Step 3600
+💓 Heartbeat: Step 3610
+📊 R:-0.38 | V_Lat:0.1 | Lane:0.50m | S:0.9
+💓 Heartbeat: Step 3620
+📊 R:0.28 | V_Lat:0.3 | Lane:0.50m | S:1.9
+💓 Heartbeat: Step 3630
+💓 Heartbeat: Step 3640
+📊 R:-0.40 | V_Lat:0.1 | Lane:0.50m | S:0.8
+💓 Heartbeat: Step 3650
+💓 Heartbeat: Step 3660
+💓 Heartbeat: Step 3670
+💓 Heartbeat: Step 3680
+📊 R:-0.45 | V_Lat:0.1 | Lane:0.51m | S:0.4
+💓 Heartbeat: Step 3690
+📊 R:-0.68 | V_Lat:0.0 | Lane:0.51m | S:0.2
+💓 Heartbeat: Step 3700
+💓 Heartbeat: Step 3710
+📊 R:-0.05 | V_Lat:0.2 | Lane:0.52m | S:1.1
+💓 Heartbeat: Step 3720
+📊 R:-0.48 | V_Lat:0.0 | Lane:0.52m | S:0.3
+💓 Heartbeat: Step 3730
+📊 R:-0.41 | V_Lat:0.0 | Lane:0.52m | S:0.7
+💓 Heartbeat: Step 3740
+💓 Heartbeat: Step 3750
+💓 Heartbeat: Step 3760
+📊 R:0.93 | V_Lat:1.3 | Lane:0.59m | S:6.4
+📊 R:0.38 | V_Lat:0.9 | Lane:0.65m | S:4.2
+💓 Heartbeat: Step 3770
+📊 R:0.91 | V_Lat:0.6 | Lane:0.68m | S:6.4
+💓 Heartbeat: Step 3780
+📊 R:-0.74 | V_Lat:0.0 | Lane:0.77m | S:0.2
+💓 Heartbeat: Step 3790
+📊 R:-0.58 | V_Lat:0.0 | Lane:0.77m | S:0.0
+📊 R:-0.54 | V_Lat:0.1 | Lane:0.77m | S:0.3
+📊 R:-0.54 | V_Lat:0.0 | Lane:0.77m | S:0.3
+💓 Heartbeat: Step 3800
+📊 R:-0.45 | V_Lat:0.1 | Lane:0.77m | S:0.9
+💓 Heartbeat: Step 3810
+📊 R:-0.74 | V_Lat:0.0 | Lane:0.78m | S:0.2
+💓 Heartbeat: Step 3820
+💓 Heartbeat: Step 3830
+📊 R:0.35 | V_Lat:0.6 | Lane:0.79m | S:2.9
+💓 Heartbeat: Step 3840
+✨ Lane Stability Achieved at step 501!
+💓 Heartbeat: Step 3850
+💓 Heartbeat: Step 3860
+💓 Heartbeat: Step 3870
+📊 R:0.19 | V_Lat:0.4 | Lane:0.82m | S:1.9
+💓 Heartbeat: Step 3880
+📊 R:0.06 | V_Lat:0.2 | Lane:0.83m | S:1.0
+💓 Heartbeat: Step 3890
+💓 Heartbeat: Step 3900
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.88m | S:0.2
+💓 Heartbeat: Step 3910
+💓 Heartbeat: Step 3920
+💓 Heartbeat: Step 3930
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.90m | S:0.0
+💓 Heartbeat: Step 3940
+💓 Heartbeat: Step 3950
+📊 R:-0.56 | V_Lat:0.0 | Lane:0.90m | S:0.3
+💓 Heartbeat: Step 3960
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.90m | S:0.4
+💓 Heartbeat: Step 3970
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.91m | S:0.0
+💓 Heartbeat: Step 3980
+💓 Heartbeat: Step 3990
+💓 Heartbeat: Step 4000
+📊 R:-0.52 | V_Lat:0.1 | Lane:0.93m | S:0.6
+📊 R:0.19 | V_Lat:0.0 | Lane:0.93m | S:2.0
+💓 Heartbeat: Step 4010
+💓 Heartbeat: Step 4020
+💓 Heartbeat: Step 4030
+💓 Heartbeat: Step 4040
+📊 R:0.36 | V_Lat:0.4 | Lane:0.96m | S:4.5
+📊 R:0.64 | V_Lat:0.4 | Lane:0.96m | S:5.1
+💓 Heartbeat: Step 4050
+💓 Heartbeat: Step 4060
+💓 Heartbeat: Step 4070
+💓 Heartbeat: Step 4080
+📊 R:-0.79 | V_Lat:0.1 | Lane:0.98m | S:0.2
+💓 Heartbeat: Step 4090
+📊 R:-0.60 | V_Lat:0.0 | Lane:0.98m | S:0.2
+📊 R:-0.49 | V_Lat:0.0 | Lane:0.98m | S:0.9
+💓 Heartbeat: Step 4100
+📊 R:-0.52 | V_Lat:0.1 | Lane:0.98m | S:0.7
+💓 Heartbeat: Step 4110
+📊 R:-0.82 | V_Lat:0.0 | Lane:0.98m | S:0.0
+💓 Heartbeat: Step 4120
+📊 R:0.20 | V_Lat:0.5 | Lane:0.99m | S:2.2
+📊 R:-0.54 | V_Lat:0.3 | Lane:0.98m | S:0.6
+💓 Heartbeat: Step 4130
+📊 R:-0.72 | V_Lat:0.1 | Lane:0.98m | S:1.0
+💓 Heartbeat: Step 4140
+💓 Heartbeat: Step 4150
+💓 Heartbeat: Step 4160
+💓 Heartbeat: Step 4170
+💓 Heartbeat: Step 4180
+📊 R:-0.52 | V_Lat:0.1 | Lane:1.00m | S:0.7
+💓 Heartbeat: Step 4190
+📊 R:-0.63 | V_Lat:0.0 | Lane:1.00m | S:0.0
+💓 Heartbeat: Step 4200
+💓 Heartbeat: Step 4210
+💓 Heartbeat: Step 4220
+💓 Heartbeat: Step 4230
+📊 R:-0.59 | V_Lat:0.0 | Lane:1.01m | S:0.3
+💓 Heartbeat: Step 4240
+📊 R:-0.78 | V_Lat:0.2 | Lane:1.01m | S:0.3
+💓 Heartbeat: Step 4250
+📊 R:0.12 | V_Lat:0.1 | Lane:1.01m | S:1.7
+📊 R:-0.94 | V_Lat:0.0 | Lane:1.01m | S:0.2
+💓 Heartbeat: Step 4260
+📊 R:0.13 | V_Lat:0.0 | Lane:1.02m | S:1.8
+💓 Heartbeat: Step 4270
+💓 Heartbeat: Step 4280
+📊 R:0.52 | V_Lat:0.6 | Lane:1.16m | S:4.6
+💓 Heartbeat: Step 4290
+💓 Heartbeat: Step 4300
+💓 Heartbeat: Step 4310
+📊 R:-0.77 | V_Lat:0.1 | Lane:1.21m | S:0.7
+📊 R:-0.68 | V_Lat:0.0 | Lane:1.23m | S:0.0
+💓 Heartbeat: Step 4320
+🛑 EARLY RESET: Stuck off-road for 41 steps.
+
+🔄 reset() called
+🧹 Cleaning up actors...
+📍 Picking spawn point...
+📌 DEBUG: Using fixed spawn point #0
+🔀 Applied spawn offset: -0.84m
+📍 Selected Spawn Point: Location(x=336.331177, y=273.743317, z=0.300000)
+🥚 Attempting to spawn actor at Location(x=336.331177, y=273.743317, z=0.300000)...
+🚗 Ego-Vehicle Spawned (Maroon) with ID: 205
+⏲️ Waiting for physics stabilization...
+📡 Obstacle Sensor Attached with ID: 206
+🚁 Local BEV Camera Attached with ID: 207
+🎥 All sensors attached and ready
+🔧 Setting up Sync Manager...
+✅ Sync Manager Ready.
+⏲️ Performing initial sync tick...
+✅ Initial sync tick complete.
+🎥 Moving spectator...
+✅ Spectator moved.
+🏁 reset() returning obs
+🚗 EPISODE #2   | Reward:   43.66 | Dist:   0.0 | Spd:  43.7 | Align:   0.0 | Safety:   0.0
+📊 R:-0.95 | V_Lat:0.0 | Lane:1.60m | S:0.1
+📊 R:-0.76 | V_Lat:0.0 | Lane:1.60m | S:0.0
+💓 Heartbeat: Step 4330
+💓 Heartbeat: Step 4340
+💓 Heartbeat: Step 4350
+📊 R:-0.72 | V_Lat:0.1 | Lane:1.60m | S:0.3
+📊 R:0.10 | V_Lat:0.2 | Lane:1.59m | S:2.4
+💓 Heartbeat: Step 4360
+💓 Heartbeat: Step 4370
+📊 R:0.15 | V_Lat:0.3 | Lane:1.59m | S:2.7
+💓 Heartbeat: Step 4380
+💓 Heartbeat: Step 4390
+📊 R:0.24 | V_Lat:0.0 | Lane:1.57m | S:3.3
+📊 R:0.60 | V_Lat:0.1 | Lane:1.56m | S:5.7
+💓 Heartbeat: Step 4400
+💓 Heartbeat: Step 4410
+💓 Heartbeat: Step 4420
+💓 Heartbeat: Step 4430
+💓 Heartbeat: Step 4440
+💓 Heartbeat: Step 4450
+💓 Heartbeat: Step 4460
+💓 Heartbeat: Step 4470
+💓 Heartbeat: Step 4480
+📊 R:-0.93 | V_Lat:0.0 | Lane:1.52m | S:0.1
+💓 Heartbeat: Step 4490
+💓 Heartbeat: Step 4500
+📊 R:-0.61 | V_Lat:0.0 | Lane:1.52m | S:0.9
+💓 Heartbeat: Step 4510
+💓 Heartbeat: Step 4520
+📊 R:0.01 | V_Lat:0.1 | Lane:1.49m | S:1.7
+📊 R:0.24 | V_Lat:0.4 | Lane:1.48m | S:3.2
+💓 Heartbeat: Step 4530
+💓 Heartbeat: Step 4540
+📊 R:-0.94 | V_Lat:0.0 | Lane:1.48m | S:0.0
+📊 R:-0.72 | V_Lat:0.0 | Lane:1.48m | S:0.1
+💓 Heartbeat: Step 4550
+💓 Heartbeat: Step 4560
+💓 Heartbeat: Step 4570
+📊 R:-0.74 | V_Lat:0.0 | Lane:1.49m | S:0.0
+💓 Heartbeat: Step 4580
+💓 Heartbeat: Step 4590
+📊 R:-0.83 | V_Lat:0.0 | Lane:1.47m | S:0.7
+💓 Heartbeat: Step 4600
+💓 Heartbeat: Step 4610
+💓 Heartbeat: Step 4620
+📊 R:-0.93 | V_Lat:0.0 | Lane:1.46m | S:0.0
+💓 Heartbeat: Step 4630
+💓 Heartbeat: Step 4640
+💓 Heartbeat: Step 4650
+💓 Heartbeat: Step 4660
+💓 Heartbeat: Step 4670
+💓 Heartbeat: Step 4680
+💓 Heartbeat: Step 4690
+💓 Heartbeat: Step 4700
+💓 Heartbeat: Step 4710
+💓 Heartbeat: Step 4720
+📊 R:-0.62 | V_Lat:0.0 | Lane:1.39m | S:0.7
+💓 Heartbeat: Step 4730
+💓 Heartbeat: Step 4740
+💓 Heartbeat: Step 4750
+💓 Heartbeat: Step 4760
+💓 Heartbeat: Step 4770
+📊 R:-0.90 | V_Lat:0.0 | Lane:1.38m | S:0.1
+📊 R:-0.05 | V_Lat:0.1 | Lane:1.38m | S:1.1
+💓 Heartbeat: Step 4780
+💓 Heartbeat: Step 4790
+💓 Heartbeat: Step 4800
+📊 R:-0.89 | V_Lat:0.1 | Lane:1.39m | S:0.2
+💓 Heartbeat: Step 4810
+📊 R:-0.71 | V_Lat:0.0 | Lane:1.39m | S:0.0
+💓 Heartbeat: Step 4820
+✨ Lane Stability Achieved at step 501!
+📊 R:-0.57 | V_Lat:0.1 | Lane:1.38m | S:1.0
+💓 Heartbeat: Step 4830
+📊 R:-0.67 | V_Lat:0.1 | Lane:1.38m | S:0.3
+💓 Heartbeat: Step 4840
+📊 R:-0.06 | V_Lat:0.1 | Lane:1.38m | S:1.0
+📊 R:-0.72 | V_Lat:0.0 | Lane:1.38m | S:0.0
+💓 Heartbeat: Step 4850
+📊 R:-0.85 | V_Lat:0.0 | Lane:1.38m | S:0.4
+💓 Heartbeat: Step 4860
+💓 Heartbeat: Step 4870
+📊 R:-0.91 | V_Lat:0.0 | Lane:1.38m | S:0.1
+📊 R:0.09 | V_Lat:0.3 | Lane:1.38m | S:2.0
+💓 Heartbeat: Step 4880
+📊 R:-0.71 | V_Lat:0.0 | Lane:1.37m | S:0.0
+💓 Heartbeat: Step 4890
+📊 R:0.14 | V_Lat:0.1 | Lane:1.36m | S:2.4
+💓 Heartbeat: Step 4900
+💓 Heartbeat: Step 4910
+💓 Heartbeat: Step 4920
+💓 Heartbeat: Step 4930
+💓 Heartbeat: Step 4940
+📊 R:1.20 | V_Lat:0.1 | Lane:1.33m | S:9.3
+💓 Heartbeat: Step 4950
+📊 R:1.51 | V_Lat:0.2 | Lane:1.28m | S:11.3
+💓 Heartbeat: Step 4960
+💓 Heartbeat: Step 4970
+💓 Heartbeat: Step 4980
+💓 Heartbeat: Step 4990
+📊 R:0.86 | V_Lat:0.7 | Lane:1.14m | S:6.7
+💓 Heartbeat: Step 5000
+💓 Heartbeat: Step 5010
+💓 Heartbeat: Step 5020
+📊 R:-0.55 | V_Lat:0.1 | Lane:1.01m | S:0.5
+💓 Heartbeat: Step 5030
+📊 R:-0.59 | V_Lat:0.1 | Lane:1.01m | S:0.3
+📊 R:-0.63 | V_Lat:0.0 | Lane:1.01m | S:0.0
+💓 Heartbeat: Step 5040
+💓 Heartbeat: Step 5050
+📊 R:-0.77 | V_Lat:0.1 | Lane:1.00m | S:0.4
+💓 Heartbeat: Step 5060
+📊 R:-0.81 | V_Lat:0.0 | Lane:1.00m | S:0.2
+💓 Heartbeat: Step 5070
+💓 Heartbeat: Step 5080
+💓 Heartbeat: Step 5090
+💓 Heartbeat: Step 5100
+📊 R:0.24 | V_Lat:0.3 | Lane:0.96m | S:2.3
+📊 R:0.33 | V_Lat:0.2 | Lane:0.95m | S:3.0
+💓 Heartbeat: Step 5110
+📊 R:0.23 | V_Lat:0.4 | Lane:0.94m | S:2.3
+📊 R:0.09 | V_Lat:0.2 | Lane:0.92m | S:5.0
+💓 Heartbeat: Step 5120
+💓 Heartbeat: Step 5130
+💓 Heartbeat: Step 5140
+📊 R:-0.05 | V_Lat:0.2 | Lane:0.83m | S:1.6
+💓 Heartbeat: Step 5150
+📊 R:-0.54 | V_Lat:0.0 | Lane:0.82m | S:0.3
+💓 Heartbeat: Step 5160
+💓 Heartbeat: Step 5170
+📊 R:-0.95 | V_Lat:0.1 | Lane:0.81m | S:0.7
+📊 R:0.26 | V_Lat:0.2 | Lane:0.81m | S:2.3
+💓 Heartbeat: Step 5180
+📊 R:-0.47 | V_Lat:0.1 | Lane:0.82m | S:0.8
+💓 Heartbeat: Step 5190
+💓 Heartbeat: Step 5200
+📊 R:0.23 | V_Lat:0.2 | Lane:0.82m | S:2.1
+💓 Heartbeat: Step 5210
+💓 Heartbeat: Step 5220
+📊 R:-0.79 | V_Lat:0.0 | Lane:0.83m | S:0.0
+💓 Heartbeat: Step 5230
+💓 Heartbeat: Step 5240
+💓 Heartbeat: Step 5250
+💓 Heartbeat: Step 5260
+💓 Heartbeat: Step 5270
+💓 Heartbeat: Step 5280
+📊 R:0.85 | V_Lat:0.4 | Lane:0.77m | S:6.1
+📊 R:0.59 | V_Lat:0.2 | Lane:0.75m | S:4.3
+💓 Heartbeat: Step 5290
+📊 R:0.79 | V_Lat:0.4 | Lane:0.75m | S:5.7
+💓 Heartbeat: Step 5300
+💓 Heartbeat: Step 5310
+💓 Heartbeat: Step 5320
+💓 Heartbeat: Step 5330
+💓 Heartbeat: Step 5340
+💓 Heartbeat: Step 5350
+💓 Heartbeat: Step 5360
+📊 R:-0.66 | V_Lat:0.0 | Lane:0.67m | S:0.6
+💓 Heartbeat: Step 5370
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.67m | S:0.1
+💓 Heartbeat: Step 5380
+💓 Heartbeat: Step 5390
+📊 R:-0.41 | V_Lat:0.0 | Lane:0.66m | S:0.9
+💓 Heartbeat: Step 5400
+💓 Heartbeat: Step 5410
+📊 R:-0.55 | V_Lat:0.0 | Lane:0.64m | S:0.0
+💓 Heartbeat: Step 5420
+📊 R:0.32 | V_Lat:0.1 | Lane:0.63m | S:2.4
+💓 Heartbeat: Step 5430
+💓 Heartbeat: Step 5440
+📊 R:-0.40 | V_Lat:0.0 | Lane:0.63m | S:0.9
+💓 Heartbeat: Step 5450
+💓 Heartbeat: Step 5460
+📊 R:0.22 | V_Lat:0.1 | Lane:0.63m | S:1.7
+💓 Heartbeat: Step 5470
+💓 Heartbeat: Step 5480
+📊 R:-0.44 | V_Lat:0.1 | Lane:0.63m | S:0.7
+💓 Heartbeat: Step 5490
+💓 Heartbeat: Step 5500
+💓 Heartbeat: Step 5510
+💓 Heartbeat: Step 5520
+📊 R:-0.03 | V_Lat:0.2 | Lane:0.58m | S:1.3
+💓 Heartbeat: Step 5530
+📊 R:0.38 | V_Lat:0.5 | Lane:0.57m | S:2.7
+📊 R:0.47 | V_Lat:0.4 | Lane:0.57m | S:3.3
+💓 Heartbeat: Step 5540
+💓 Heartbeat: Step 5550
+📊 R:-0.44 | V_Lat:0.1 | Lane:0.56m | S:0.6
+💓 Heartbeat: Step 5560
+💓 Heartbeat: Step 5570
+💓 Heartbeat: Step 5580
+💓 Heartbeat: Step 5590
+📊 R:-0.51 | V_Lat:0.0 | Lane:0.54m | S:0.1
+💓 Heartbeat: Step 5600
+📊 R:0.08 | V_Lat:0.6 | Lane:0.49m | S:1.9
+💓 Heartbeat: Step 5610
+💓 Heartbeat: Step 5620
+📊 R:0.27 | V_Lat:0.2 | Lane:0.47m | S:3.3
+💓 Heartbeat: Step 5630
+📊 R:0.58 | V_Lat:0.6 | Lane:0.52m | S:3.9
+💓 Heartbeat: Step 5640
+📊 R:-0.66 | V_Lat:0.0 | Lane:0.52m | S:0.4
+💓 Heartbeat: Step 5650
+💓 Heartbeat: Step 5660
+📊 R:0.34 | V_Lat:0.2 | Lane:0.52m | S:2.3
+💓 Heartbeat: Step 5670
+💓 Heartbeat: Step 5680
+💓 Heartbeat: Step 5690
+💓 Heartbeat: Step 5700
+💓 Heartbeat: Step 5710
+💓 Heartbeat: Step 5720
+📊 R:-0.40 | V_Lat:0.0 | Lane:0.54m | S:0.8
+📊 R:-0.52 | V_Lat:0.0 | Lane:0.54m | S:0.0
+💓 Heartbeat: Step 5730
+📊 R:0.14 | V_Lat:0.0 | Lane:0.54m | S:1.1
+💓 Heartbeat: Step 5740
+💓 Heartbeat: Step 5750
+💓 Heartbeat: Step 5760
+📊 R:-0.51 | V_Lat:0.0 | Lane:0.54m | S:0.1
+💓 Heartbeat: Step 5770
+💓 Heartbeat: Step 5780
+💓 Heartbeat: Step 5790
+💓 Heartbeat: Step 5800
+💓 Heartbeat: Step 5810
+📊 R:0.24 | V_Lat:0.3 | Lane:0.50m | S:1.6
+📊 R:0.51 | V_Lat:0.7 | Lane:0.48m | S:3.4
+💓 Heartbeat: Step 5820
+💓 Heartbeat: Step 5830
+💓 Heartbeat: Step 5840
+💓 Heartbeat: Step 5850
+📊 R:-0.66 | V_Lat:0.0 | Lane:0.41m | S:0.2
+📊 R:-0.45 | V_Lat:0.0 | Lane:0.41m | S:0.3
+💓 Heartbeat: Step 5860
+💓 Heartbeat: Step 5870
+📊 R:0.48 | V_Lat:0.4 | Lane:0.41m | S:3.1
+📊 R:0.02 | V_Lat:0.2 | Lane:0.40m | S:1.4
+💓 Heartbeat: Step 5880
+💓 Heartbeat: Step 5890
+💓 Heartbeat: Step 5900
+💓 Heartbeat: Step 5910
+📊 R:0.35 | V_Lat:0.6 | Lane:0.47m | S:3.7
+💓 Heartbeat: Step 5920
+💓 Heartbeat: Step 5930
+💓 Heartbeat: Step 5940
+💓 Heartbeat: Step 5950
+💓 Heartbeat: Step 5960
+📊 R:-0.39 | V_Lat:0.1 | Lane:0.31m | S:0.6
+💓 Heartbeat: Step 5970
+💓 Heartbeat: Step 5980
+💓 Heartbeat: Step 5990
+📊 R:0.96 | V_Lat:0.1 | Lane:0.27m | S:6.0
+💓 Heartbeat: Step 6000
+📊 R:1.71 | V_Lat:2.0 | Lane:0.07m | S:10.7
+📊 R:1.81 | V_Lat:0.8 | Lane:0.05m | S:11.3
+📊 R:1.27 | V_Lat:0.3 | Lane:0.04m | S:9.1
+💓 Heartbeat: Step 6010
+📊 R:0.90 | V_Lat:0.2 | Lane:0.04m | S:6.7
+📊 R:0.34 | V_Lat:0.0 | Lane:0.04m | S:3.0
+💓 Heartbeat: Step 6020
+📊 R:-0.41 | V_Lat:0.0 | Lane:0.04m | S:0.0
+💓 Heartbeat: Step 6030
+💓 Heartbeat: Step 6040
+💓 Heartbeat: Step 6050
+📊 R:0.83 | V_Lat:0.7 | Lane:0.00m | S:4.8
+💓 Heartbeat: Step 6060
+💓 Heartbeat: Step 6070
+💓 Heartbeat: Step 6080
+💓 Heartbeat: Step 6090
+📊 R:-0.37 | V_Lat:0.0 | Lane:0.04m | S:0.3
+💓 Heartbeat: Step 6100
+💓 Heartbeat: Step 6110
+💓 Heartbeat: Step 6120
+📊 R:-0.31 | V_Lat:0.0 | Lane:0.05m | S:0.7
+📊 R:-0.51 | V_Lat:0.1 | Lane:0.06m | S:0.7
+📊 R:-0.29 | V_Lat:0.1 | Lane:0.06m | S:0.8
+💓 Heartbeat: Step 6130
+💓 Heartbeat: Step 6140
+💓 Heartbeat: Step 6150
+💓 Heartbeat: Step 6160
+💓 Heartbeat: Step 6170
+💓 Heartbeat: Step 6180
+💓 Heartbeat: Step 6190
+📊 R:1.65 | V_Lat:0.7 | Lane:0.22m | S:10.5
+💓 Heartbeat: Step 6200
+💓 Heartbeat: Step 6210
+📊 R:-19.75 | V_Lat:0.2 | Lane:0.30m | S:1.4
+💓 Heartbeat: Step 6220
+💓 Heartbeat: Step 6230
+💓 Heartbeat: Step 6240
+💓 Heartbeat: Step 6250
+💓 Heartbeat: Step 6260
+💓 Heartbeat: Step 6270
+💓 Heartbeat: Step 6280
+📊 R:-19.37 | V_Lat:1.2 | Lane:0.39m | S:4.1
+💓 Heartbeat: Step 6290
+💓 Heartbeat: Step 6300
+💓 Heartbeat: Step 6310
+💓 Heartbeat: Step 6320
+📊 R:-19.07 | V_Lat:2.2 | Lane:1.31m | S:8.7
+💓 Heartbeat: Step 6330
+💓 Heartbeat: Step 6340
+
+🔄 reset() called
+🧹 Cleaning up actors...
+📍 Picking spawn point...
+📌 DEBUG: Using fixed spawn point #0
+🔀 Applied spawn offset: -1.15m
+📍 Selected Spawn Point: Location(x=336.638184, y=273.743317, z=0.300000)
+🥚 Attempting to spawn actor at Location(x=336.638184, y=273.743317, z=0.300000)...
+🚗 Ego-Vehicle Spawned (Maroon) with ID: 209
+⏲️ Waiting for physics stabilization...
+📡 Obstacle Sensor Attached with ID: 210
+🚁 Local BEV Camera Attached with ID: 211
+🎥 All sensors attached and ready
+🔧 Setting up Sync Manager...
+✅ Sync Manager Ready.
+⏲️ Performing initial sync tick...
+✅ Initial sync tick complete.
+🎥 Moving spectator...
+✅ Spectator moved.
+🏁 reset() returning obs
+🚗 EPISODE #3   | Reward:  136.48 | Dist:   0.0 | Spd: 146.5 | Align:   0.0 | Safety: -10.0
+💓 Heartbeat: Step 6350
+📊 R:-0.77 | V_Lat:0.0 | Lane:1.90m | S:0.2
+💓 Heartbeat: Step 6360
+💓 Heartbeat: Step 6370
+📊 R:-0.11 | V_Lat:0.2 | Lane:1.90m | S:1.3
+💓 Heartbeat: Step 6380
+💓 Heartbeat: Step 6390
+💓 Heartbeat: Step 6400
+💓 Heartbeat: Step 6410
+📊 R:-0.73 | V_Lat:0.1 | Lane:1.91m | S:0.5
+💓 Heartbeat: Step 6420
+💓 Heartbeat: Step 6430
+💓 Heartbeat: Step 6440
+📊 R:-0.80 | V_Lat:0.0 | Lane:1.94m | S:0.0
+💓 Heartbeat: Step 6450
+💓 Heartbeat: Step 6460
+💓 Heartbeat: Step 6470
+📊 R:-2.80 | V_Lat:0.0 | Lane:1.98m | S:0.0
+💓 Heartbeat: Step 6480
+📊 R:-3.87 | V_Lat:0.0 | Lane:1.98m | S:0.2
+📊 R:-2.83 | V_Lat:0.0 | Lane:1.98m | S:0.7
+💓 Heartbeat: Step 6490
+💓 Heartbeat: Step 6500
+💓 Heartbeat: Step 6510
+💓 Heartbeat: Step 6520
+💓 Heartbeat: Step 6530
+📊 R:-2.34 | V_Lat:0.3 | Lane:1.95m | S:1.3
+💓 Heartbeat: Step 6540
+📊 R:-3.01 | V_Lat:0.0 | Lane:1.94m | S:0.2
+💓 Heartbeat: Step 6550
+💓 Heartbeat: Step 6560
+💓 Heartbeat: Step 6570
+📊 R:-3.46 | V_Lat:0.1 | Lane:1.92m | S:0.3
+📊 R:-2.83 | V_Lat:0.0 | Lane:1.91m | S:1.0
+💓 Heartbeat: Step 6580
+💓 Heartbeat: Step 6590
+💓 Heartbeat: Step 6600
+📊 R:-2.82 | V_Lat:0.1 | Lane:1.89m | S:0.6
+💓 Heartbeat: Step 6610
+💓 Heartbeat: Step 6620
+💓 Heartbeat: Step 6630
+💓 Heartbeat: Step 6640
+💓 Heartbeat: Step 6650
+💓 Heartbeat: Step 6660
+💓 Heartbeat: Step 6670
+💓 Heartbeat: Step 6680
+💓 Heartbeat: Step 6690
+💓 Heartbeat: Step 6700
+📊 R:-2.80 | V_Lat:0.0 | Lane:1.85m | S:0.1
+💓 Heartbeat: Step 6710
+📊 R:-2.84 | V_Lat:0.2 | Lane:1.85m | S:1.0
+📊 R:-2.35 | V_Lat:0.1 | Lane:1.85m | S:1.4
+💓 Heartbeat: Step 6720
+💓 Heartbeat: Step 6730
+📊 R:-3.01 | V_Lat:0.1 | Lane:1.83m | S:0.2
+💓 Heartbeat: Step 6740
+💓 Heartbeat: Step 6750
+📊 R:-3.00 | V_Lat:0.0 | Lane:1.82m | S:0.2
+💓 Heartbeat: Step 6760
+💓 Heartbeat: Step 6770
+💓 Heartbeat: Step 6780
+💓 Heartbeat: Step 6790
+💓 Heartbeat: Step 6800
+💓 Heartbeat: Step 6810
+💓 Heartbeat: Step 6820
+📊 R:-2.37 | V_Lat:0.4 | Lane:1.78m | S:1.9
+📊 R:-2.38 | V_Lat:0.4 | Lane:1.78m | S:2.3
+💓 Heartbeat: Step 6830
+📊 R:-2.34 | V_Lat:0.0 | Lane:1.77m | S:1.1
+💓 Heartbeat: Step 6840
+✨ Lane Stability Achieved at step 501!
+💓 Heartbeat: Step 6850
+📊 R:-2.83 | V_Lat:0.2 | Lane:1.76m | S:0.8
+📊 R:-2.34 | V_Lat:0.3 | Lane:1.76m | S:1.1
+💓 Heartbeat: Step 6860
+💓 Heartbeat: Step 6870
+📊 R:-2.81 | V_Lat:0.1 | Lane:1.74m | S:0.5
+📊 R:-2.79 | V_Lat:0.0 | Lane:1.73m | S:0.0
+💓 Heartbeat: Step 6880
+💓 Heartbeat: Step 6890
+💓 Heartbeat: Step 6900
+📊 R:-2.54 | V_Lat:0.1 | Lane:1.69m | S:6.7
+📊 R:-2.56 | V_Lat:0.0 | Lane:1.68m | S:7.2
+💓 Heartbeat: Step 6910
+📊 R:-2.72 | V_Lat:0.2 | Lane:1.66m | S:11.1
+💓 Heartbeat: Step 6920
+💓 Heartbeat: Step 6930
+💓 Heartbeat: Step 6940
+📊 R:-2.64 | V_Lat:0.2 | Lane:1.32m | S:6.1
+💓 Heartbeat: Step 6950
+💓 Heartbeat: Step 6960
+📊 R:-2.64 | V_Lat:0.7 | Lane:1.13m | S:12.0
+💓 Heartbeat: Step 6970
+💓 Heartbeat: Step 6980
+📊 R:-2.71 | V_Lat:2.8 | Lane:0.83m | S:15.4
+💓 Heartbeat: Step 6990
+💓 Heartbeat: Step 7000
+💓 Heartbeat: Step 7010
+💓 Heartbeat: Step 7020
+📊 R:-2.25 | V_Lat:0.6 | Lane:0.30m | S:6.2
+💓 Heartbeat: Step 7030
+📊 R:-2.27 | V_Lat:0.9 | Lane:0.26m | S:7.0
+📊 R:-3.06 | V_Lat:1.3 | Lane:0.25m | S:7.0
+💓 Heartbeat: Step 7040
+📊 R:-2.31 | V_Lat:0.4 | Lane:0.21m | S:3.5
+📊 R:-2.91 | V_Lat:0.1 | Lane:0.22m | S:0.7
+💓 Heartbeat: Step 7050
+💓 Heartbeat: Step 7060
+📊 R:-2.21 | V_Lat:0.3 | Lane:0.15m | S:6.1
+💓 Heartbeat: Step 7070
+💓 Heartbeat: Step 7080
+📊 R:-2.29 | V_Lat:0.3 | Lane:0.12m | S:7.9
+💓 Heartbeat: Step 7090
+💓 Heartbeat: Step 7100
+📊 R:-2.02 | V_Lat:0.4 | Lane:0.13m | S:2.0
+💓 Heartbeat: Step 7110
+💓 Heartbeat: Step 7120
+📊 R:-2.20 | V_Lat:1.1 | Lane:0.17m | S:5.4
+📊 R:-2.34 | V_Lat:0.6 | Lane:0.22m | S:8.3
+💓 Heartbeat: Step 7130
+📊 R:-2.42 | V_Lat:0.5 | Lane:0.23m | S:5.8
+📊 R:-2.27 | V_Lat:0.6 | Lane:0.24m | S:6.9
+💓 Heartbeat: Step 7140
+📊 R:-2.52 | V_Lat:1.0 | Lane:0.28m | S:11.9
+💓 Heartbeat: Step 7150
+💓 Heartbeat: Step 7160
+📊 R:-2.50 | V_Lat:0.5 | Lane:0.40m | S:10.8
+💓 Heartbeat: Step 7170
+💓 Heartbeat: Step 7180
+💓 Heartbeat: Step 7190
+📊 R:-2.72 | V_Lat:1.4 | Lane:0.51m | S:15.3
+💓 Heartbeat: Step 7200
+📊 R:-2.59 | V_Lat:1.8 | Lane:0.45m | S:12.8
+💓 Heartbeat: Step 7210
+📊 R:-2.27 | V_Lat:0.5 | Lane:0.34m | S:6.3
+💓 Heartbeat: Step 7220
+💓 Heartbeat: Step 7230
+📊 R:-2.50 | V_Lat:0.0 | Lane:0.35m | S:0.4
+💓 Heartbeat: Step 7240
+📊 R:-2.09 | V_Lat:0.0 | Lane:0.35m | S:2.5
+💓 Heartbeat: Step 7250
+💓 Heartbeat: Step 7260
+📊 R:-2.72 | V_Lat:0.1 | Lane:0.35m | S:1.0
+💓 Heartbeat: Step 7270
+💓 Heartbeat: Step 7280
+💓 Heartbeat: Step 7290
+📊 R:-2.25 | V_Lat:0.5 | Lane:0.30m | S:6.1
+💓 Heartbeat: Step 7300
+💓 Heartbeat: Step 7310
+📊 R:-2.01 | V_Lat:0.1 | Lane:0.25m | S:1.2
+💓 Heartbeat: Step 7320
+📊 R:-2.11 | V_Lat:0.2 | Lane:0.25m | S:3.4
+📊 R:-2.00 | V_Lat:0.0 | Lane:0.25m | S:1.1
+💓 Heartbeat: Step 7330
+📊 R:-2.55 | V_Lat:1.1 | Lane:0.30m | S:7.4
+💓 Heartbeat: Step 7340
+💓 Heartbeat: Step 7350
+📊 R:-2.51 | V_Lat:0.5 | Lane:0.29m | S:11.6
+💓 Heartbeat: Step 7360
+📊 R:-2.58 | V_Lat:1.0 | Lane:0.24m | S:13.5
+💓 Heartbeat: Step 7370
+💓 Heartbeat: Step 7380
+📊 R:-2.62 | V_Lat:3.4 | Lane:0.02m | S:13.3
+💓 Heartbeat: Step 7390
+💓 Heartbeat: Step 7400
+💓 Heartbeat: Step 7410
+📊 R:-2.63 | V_Lat:1.7 | Lane:0.38m | S:14.0
+📊 R:-2.69 | V_Lat:1.8 | Lane:0.42m | S:15.0
+💓 Heartbeat: Step 7420
+💓 Heartbeat: Step 7430
+💓 Heartbeat: Step 7440
+💓 Heartbeat: Step 7450
+💓 Heartbeat: Step 7460
+💓 Heartbeat: Step 7470
+💓 Heartbeat: Step 7480
+💓 Heartbeat: Step 7490
+💓 Heartbeat: Step 7500
+📊 R:-0.27 | V_Lat:13.2 | Lane:0.09m | S:16.2
+💓 Heartbeat: Step 7510
+💓 Heartbeat: Step 7520
+💓 Heartbeat: Step 7530
+📊 R:-1.32 | V_Lat:0.3 | Lane:1.48m | S:0.3
+💓 Heartbeat: Step 7540
+💓 Heartbeat: Step 7550
+📊 R:-1.50 | V_Lat:0.3 | Lane:1.43m | S:0.3
+💓 Heartbeat: Step 7560
+💓 Heartbeat: Step 7570
+📊 R:-1.30 | V_Lat:0.0 | Lane:1.32m | S:0.0
+💓 Heartbeat: Step 7580
+💓 Heartbeat: Step 7590
+💓 Heartbeat: Step 7600
+📊 R:-1.02 | V_Lat:4.9 | Lane:0.95m | S:5.0
+📊 R:-1.15 | V_Lat:7.4 | Lane:0.61m | S:7.4
+💓 Heartbeat: Step 7610
+
+🔄 reset() called
+🧹 Cleaning up actors...
+📍 Picking spawn point...
+📌 DEBUG: Using fixed spawn point #0
+🔀 Applied spawn offset: -0.05m
+📍 Selected Spawn Point: Location(x=335.543121, y=273.743317, z=0.300000)
+🥚 Attempting to spawn actor at Location(x=335.543121, y=273.743317, z=0.300000)...
+🚗 Ego-Vehicle Spawned (Maroon) with ID: 213
+⏲️ Waiting for physics stabilization...
+📡 Obstacle Sensor Attached with ID: 214
+🚁 Local BEV Camera Attached with ID: 215
+🎥 All sensors attached and ready
+🔧 Setting up Sync Manager...
+✅ Sync Manager Ready.
+⏲️ Performing initial sync tick...
+✅ Initial sync tick complete.
+🎥 Moving spectator...
+✅ Spectator moved.
+🏁 reset() returning obs
+🚗 EPISODE #4   | Reward:  196.99 | Dist:   0.0 | Spd: 207.0 | Align:   0.0 | Safety: -10.0
+----------------------------------
+| rollout/           |           |
+|    ep_len_mean     | 1.9e+03   |
+|    ep_rew_mean     | -1.71e+03 |
+| time/              |           |
+|    episodes        | 4         |
+|    fps             | 8         |
+|    time_elapsed    | 941       |
+|    total_timesteps | 7614      |
+| train/             |           |
+|    actor_loss      | -7.18     |
+|    critic_loss     | 1.06      |
+|    ent_coef        | 0.332     |
+|    ent_coef_loss   | -3.58     |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 3705      |
+----------------------------------
+💓 Heartbeat: Step 7620
+📊 R:-0.43 | V_Lat:0.1 | Lane:0.81m | S:1.0
+📊 R:0.14 | V_Lat:0.0 | Lane:0.81m | S:1.5
+💓 Heartbeat: Step 7630
+💓 Heartbeat: Step 7640
+💓 Heartbeat: Step 7650
+💓 Heartbeat: Step 7660
+💓 Heartbeat: Step 7670
+📊 R:-0.71 | V_Lat:0.0 | Lane:0.81m | S:0.5
+💓 Heartbeat: Step 7680
+💓 Heartbeat: Step 7690
+📊 R:-0.47 | V_Lat:0.1 | Lane:0.79m | S:0.8
+💓 Heartbeat: Step 7700
+💓 Heartbeat: Step 7710
+📊 R:0.39 | V_Lat:0.0 | Lane:0.79m | S:3.1
+💓 Heartbeat: Step 7720
+💓 Heartbeat: Step 7730
+📊 R:0.49 | V_Lat:0.1 | Lane:0.79m | S:3.8
+💓 Heartbeat: Step 7740
+💓 Heartbeat: Step 7750
+💓 Heartbeat: Step 7760
+💓 Heartbeat: Step 7770
+💓 Heartbeat: Step 7780
+📊 R:0.46 | V_Lat:0.2 | Lane:0.72m | S:3.5
+💓 Heartbeat: Step 7790
+📊 R:0.17 | V_Lat:0.2 | Lane:0.72m | S:1.6
+💓 Heartbeat: Step 7800
+💓 Heartbeat: Step 7810
+💓 Heartbeat: Step 7820
+💓 Heartbeat: Step 7830
+📊 R:0.90 | V_Lat:0.4 | Lane:0.76m | S:6.4
+💓 Heartbeat: Step 7840
+💓 Heartbeat: Step 7850
+💓 Heartbeat: Step 7860
+📊 R:1.79 | V_Lat:2.2 | Lane:0.72m | S:12.2
+💓 Heartbeat: Step 7870
+📊 R:1.70 | V_Lat:3.6 | Lane:0.39m | S:13.3
+📊 R:2.39 | V_Lat:3.1 | Lane:0.24m | S:15.5
+💓 Heartbeat: Step 7880
+💓 Heartbeat: Step 7890
+📊 R:1.86 | V_Lat:3.4 | Lane:0.07m | S:12.7
+📊 R:1.81 | V_Lat:3.9 | Lane:0.10m | S:12.9
+📊 R:1.55 | V_Lat:4.9 | Lane:0.35m | S:12.8
+💓 Heartbeat: Step 7900
+💓 Heartbeat: Step 7910
+📊 R:-0.78 | V_Lat:0.0 | Lane:0.75m | S:0.1
+💓 Heartbeat: Step 7920
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.74m | S:0.2
+💓 Heartbeat: Step 7930
+💓 Heartbeat: Step 7940
+💓 Heartbeat: Step 7950
+💓 Heartbeat: Step 7960
+📊 R:-0.59 | V_Lat:0.0 | Lane:0.74m | S:0.0
+💓 Heartbeat: Step 7970
+💓 Heartbeat: Step 7980
+💓 Heartbeat: Step 7990
+💓 Heartbeat: Step 8000
+💓 Heartbeat: Step 8010
+📊 R:-0.71 | V_Lat:0.1 | Lane:0.74m | S:0.6
+📊 R:-0.60 | V_Lat:0.0 | Lane:0.74m | S:0.0
+💓 Heartbeat: Step 8020
+💓 Heartbeat: Step 8030
+📊 R:-0.79 | V_Lat:0.0 | Lane:0.74m | S:0.1
+💓 Heartbeat: Step 8040
+📊 R:-0.79 | V_Lat:0.0 | Lane:0.74m | S:0.0
+💓 Heartbeat: Step 8050
+📊 R:-0.52 | V_Lat:0.0 | Lane:0.74m | S:0.5
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.74m | S:0.2
+📊 R:-0.60 | V_Lat:0.0 | Lane:0.74m | S:0.0
+💓 Heartbeat: Step 8060
+💓 Heartbeat: Step 8070
+📊 R:-0.60 | V_Lat:0.0 | Lane:0.74m | S:0.0
+💓 Heartbeat: Step 8080
+📊 R:-0.56 | V_Lat:0.0 | Lane:0.74m | S:0.2
+💓 Heartbeat: Step 8090
+💓 Heartbeat: Step 8100
+📊 R:-0.76 | V_Lat:0.1 | Lane:0.74m | S:0.2
+💓 Heartbeat: Step 8110
+✨ Lane Stability Achieved at step 501!
+💓 Heartbeat: Step 8120
+💓 Heartbeat: Step 8130
+💓 Heartbeat: Step 8140
+💓 Heartbeat: Step 8150
+💓 Heartbeat: Step 8160
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8170
+📊 R:-0.88 | V_Lat:0.0 | Lane:0.73m | S:0.0
+💓 Heartbeat: Step 8180
+💓 Heartbeat: Step 8190
+💓 Heartbeat: Step 8200
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8210
+📊 R:-0.74 | V_Lat:0.1 | Lane:0.73m | S:0.4
+💓 Heartbeat: Step 8220
+📊 R:-0.78 | V_Lat:0.0 | Lane:0.73m | S:0.1
+💓 Heartbeat: Step 8230
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.73m | S:0.2
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8240
+📊 R:-0.79 | V_Lat:0.0 | Lane:0.73m | S:0.1
+💓 Heartbeat: Step 8250
+💓 Heartbeat: Step 8260
+💓 Heartbeat: Step 8270
+📊 R:-0.15 | V_Lat:0.1 | Lane:0.73m | S:1.0
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8280
+💓 Heartbeat: Step 8290
+💓 Heartbeat: Step 8300
+📊 R:-0.58 | V_Lat:0.0 | Lane:0.73m | S:0.1
+💓 Heartbeat: Step 8310
+💓 Heartbeat: Step 8320
+💓 Heartbeat: Step 8330
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8340
+📊 R:-0.76 | V_Lat:0.1 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8350
+💓 Heartbeat: Step 8360
+💓 Heartbeat: Step 8370
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8380
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.73m | S:0.2
+📊 R:-0.76 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8390
+💓 Heartbeat: Step 8400
+💓 Heartbeat: Step 8410
+💓 Heartbeat: Step 8420
+💓 Heartbeat: Step 8430
+💓 Heartbeat: Step 8440
+💓 Heartbeat: Step 8450
+📊 R:-0.59 | V_Lat:0.0 | Lane:0.73m | S:0.0
+💓 Heartbeat: Step 8460
+📊 R:-0.78 | V_Lat:0.0 | Lane:0.73m | S:0.1
+💓 Heartbeat: Step 8470
+💓 Heartbeat: Step 8480
+💓 Heartbeat: Step 8490
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8500
+📊 R:-0.77 | V_Lat:0.0 | Lane:0.73m | S:0.2
+💓 Heartbeat: Step 8510
+💓 Heartbeat: Step 8520
+💓 Heartbeat: Step 8530
+📊 R:-0.54 | V_Lat:0.0 | Lane:0.73m | S:0.4
+💓 Heartbeat: Step 8540
+📊 R:-0.59 | V_Lat:0.0 | Lane:0.73m | S:0.0
+💓 Heartbeat: Step 8550
+💓 Heartbeat: Step 8560
+💓 Heartbeat: Step 8570
+📊 R:-0.58 | V_Lat:0.0 | Lane:0.73m | S:0.1
+💓 Heartbeat: Step 8580
+💓 Heartbeat: Step 8590
+💓 Heartbeat: Step 8600
+💓 Heartbeat: Step 8610
+💓 Heartbeat: Step 8620
+💓 Heartbeat: Step 8630
+💓 Heartbeat: Step 8640
+💓 Heartbeat: Step 8650
+💓 Heartbeat: Step 8660
+💓 Heartbeat: Step 8670
+💓 Heartbeat: Step 8680
+💓 Heartbeat: Step 8690
+💓 Heartbeat: Step 8700
+💓 Heartbeat: Step 8710
+📊 R:-0.60 | V_Lat:0.0 | Lane:0.74m | S:0.0
+💓 Heartbeat: Step 8720
+💓 Heartbeat: Step 8730
+💓 Heartbeat: Step 8740
+💓 Heartbeat: Step 8750
+💓 Heartbeat: Step 8760
+📊 R:-0.60 | V_Lat:0.0 | Lane:0.78m | S:0.0
+💓 Heartbeat: Step 8770
+📊 R:-0.57 | V_Lat:0.0 | Lane:0.78m | S:0.3
+📊 R:-0.57 | V_Lat:0.0 | Lane:0.78m | S:0.2
+💓 Heartbeat: Step 8780
+💓 Heartbeat: Step 8790
+💓 Heartbeat: Step 8800
+💓 Heartbeat: Step 8810
+💓 Heartbeat: Step 8820
+💓 Heartbeat: Step 8830
+📊 R:-0.56 | V_Lat:0.0 | Lane:0.79m | S:0.3
+💓 Heartbeat: Step 8840
+📊 R:-0.57 | V_Lat:0.0 | Lane:0.79m | S:0.3
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.79m | S:0.5
+💓 Heartbeat: Step 8850
+💓 Heartbeat: Step 8860
+📊 R:-0.58 | V_Lat:0.0 | Lane:0.79m | S:0.2
+💓 Heartbeat: Step 8870
+💓 Heartbeat: Step 8880
+💓 Heartbeat: Step 8890
+💓 Heartbeat: Step 8900
+📊 R:-0.53 | V_Lat:0.0 | Lane:0.83m | S:0.6
+💓 Heartbeat: Step 8910
+💓 Heartbeat: Step 8920
+💓 Heartbeat: Step 8930
+💓 Heartbeat: Step 8940
+💓 Heartbeat: Step 8950
+💓 Heartbeat: Step 8960
+💓 Heartbeat: Step 8970
+💓 Heartbeat: Step 8980
+💓 Heartbeat: Step 8990
+📊 R:-0.57 | V_Lat:0.0 | Lane:0.84m | S:0.3
+💓 Heartbeat: Step 9000
+💓 Heartbeat: Step 9010
+📊 R:-0.79 | V_Lat:0.0 | Lane:0.83m | S:0.2
+💓 Heartbeat: Step 9020
+💓 Heartbeat: Step 9030
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.83m | S:0.0
+💓 Heartbeat: Step 9040
+💓 Heartbeat: Step 9050
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.84m | S:0.0
+💓 Heartbeat: Step 9060
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.84m | S:0.0
+💓 Heartbeat: Step 9070
+💓 Heartbeat: Step 9080
+💓 Heartbeat: Step 9090
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.83m | S:0.0
+💓 Heartbeat: Step 9100
+💓 Heartbeat: Step 9110
+💓 Heartbeat: Step 9120
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.84m | S:0.0
+💓 Heartbeat: Step 9130
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.84m | S:0.0
+💓 Heartbeat: Step 9140
+📊 R:-0.81 | V_Lat:0.0 | Lane:0.84m | S:0.0
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.84m | S:0.0
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.84m | S:0.0
+💓 Heartbeat: Step 9150
+💓 Heartbeat: Step 9160
+💓 Heartbeat: Step 9170
+💓 Heartbeat: Step 9180
+💓 Heartbeat: Step 9190
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.84m | S:0.0
+💓 Heartbeat: Step 9200
+📊 R:0.05 | V_Lat:0.2 | Lane:0.84m | S:1.1
+💓 Heartbeat: Step 9210
+💓 Heartbeat: Step 9220
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.85m | S:0.0
+📊 R:-0.61 | V_Lat:0.0 | Lane:0.85m | S:0.0
+💓 Heartbeat: Step 9230
+💓 Heartbeat: Step 9240
+💓 Heartbeat: Step 9250
+💓 Heartbeat: Step 9260

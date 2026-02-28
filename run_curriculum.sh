@@ -6,8 +6,11 @@ export FORCE_CPU=0 # Set to 1 if GPU hangs persist
 
 # Initialize conda
 eval "$(/opt/miniforge3/bin/conda shell.bash hook)"
-conda activate carla_py37
+conda activate carla_modern
 export USE_CARLA=1
+
+# Add Nvidia library paths (Dynamically resolved)
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/venv/carla_modern/lib/python3.8/site-packages/nvidia/cublas/lib:/venv/carla_modern/lib/python3.8/site-packages/nvidia/cuda_nvrtc/lib:/venv/carla_modern/lib/python3.8/site-packages/nvidia/cuda_runtime/lib:/venv/carla_modern/lib/python3.8/site-packages/nvidia/cudnn/lib
 
 # Execute Stages (Support resuming, e.g. ./run_curriculum.sh 3 5)
 START_STAGE=${1:-1}

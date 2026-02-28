@@ -1,0 +1,61 @@
+nohup: ignoring input
+🧹 Cleaning up old model artifacts (Fresh Start)...
+
+==================================================
+♻️  PREPARING STAGE 1 (Fresh Server Restart)
+==================================================
+🚀 Launching CARLA 0.9.13 in Headless Mode...
+GPU Optimization: RTX 4000 SFF (Ada Generation)
+Waiting 10s for CARLA initialization...
+✅ CARLA Server is ready.
+🚀 Running Training Stage 1...
+🚀 Running Training Stage 1...
+🔒 Lock acquired. Starting training...
+/venv/carla_py37/lib/python3.7/site-packages/torch/cuda/__init__.py:155: UserWarning: 
+NVIDIA GeForce RTX 5070 Ti with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_37 sm_50 sm_60 sm_70 sm_75 sm_80 sm_86.
+If you want to use the NVIDIA GeForce RTX 5070 Ti GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(incompatible_device_warn.format(device_name, capability, " ".join(arch_list), device_name))
+🖥️  GPU DETECTED: NVIDIA GeForce RTX 5070 Ti (16.6 GB VRAM)
+⚙️  CUDA Version: 11.7
+--- Using CARLA 0.9.13 Backend (Headless) ---
+=== Starting Training (Device: cuda) ===
+
+🚀 STARTING SINGLE STAGE: Stage 1: Steering Mastery (Map: Town01)
+🚀 Initializing Environment...
+🔌 Connecting to CARLA server at 0.0.0.0:2000...
+✅ Successfully connected to CARLA Server (Attempt 1/10)
+📦 Wrapping Environment (Monitor + DummyVecEnv)...
+✅ Environment Wrapped.
+🆕 Initializing fresh SAC agent (Debug: False)...
+Using cuda device
+✅ SAC Constructor Complete.
+Training Stage 1 (Goal: 200.0 reward)...
+
+🔄 reset() called
+🧹 Cleaning up actors...
+📍 Picking spawn point...
+📌 DEBUG: Using fixed spawn point #0
+🔀 Applied spawn offset: -0.75m
+📍 Selected Spawn Point: Location(x=336.235413, y=273.743317, z=0.300000)
+🥚 Attempting to spawn actor at Location(x=336.235413, y=273.743317, z=0.300000)...
+🚗 Ego-Vehicle Spawned (Maroon) with ID: 197
+⏲️ Waiting for physics stabilization...
+📡 Obstacle Sensor Attached with ID: 198
+🚁 Local BEV Camera Attached with ID: 199
+🎥 All sensors attached and ready
+🔧 Setting up Sync Manager...
+✅ Sync Manager Ready.
+⏲️ Performing initial sync tick...
+✅ Initial sync tick complete.
+🎥 Moving spectator...
+✅ Spectator moved.
+🏁 reset() returning obs
+Logging to ./outputs/stage_1/tensorboard/SAC_0
+👣 Step 0
+📊 R:-0.92 | V_Lat:0.0 | Lane:1.50m | S:0.2
+📊 R:-0.74 | V_Lat:0.0 | Lane:1.50m | S:0.0
+📊 R:-0.74 | V_Lat:0.0 | Lane:1.50m | S:0.0
+📊 R:-0.74 | V_Lat:0.0 | Lane:1.50m | S:0.0
+Killed

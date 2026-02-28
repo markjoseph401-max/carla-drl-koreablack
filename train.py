@@ -5,12 +5,12 @@ import torch
 import time
 import gc
 
-torch.set_num_threads(1)
-try:
-    torch.set_num_interop_threads(1)
-except Exception:
-    pass
-from agent_logic import get_sac_agent
+# torch.set_num_threads(1)
+# try:
+#     torch.set_num_interop_threads(1)
+# except Exception:
+#     pass
+from carla_env import get_sac_agent
 from stable_baselines3 import SAC
 from stable_baselines3.common.callbacks import CheckpointCallback, BaseCallback
 from metrics_logger import TransparencyCallback
@@ -135,11 +135,9 @@ def train():
             
             # Manual wrapping for stability and visibility
             from stable_baselines3.common.monitor import Monitor
-            from stable_baselines3.common.vec_env import DummyVecEnv
             
-            print("📦 Wrapping Environment (Monitor + DummyVecEnv)...", flush=True)
-            env_wrapped = Monitor(env_raw)
-            env = DummyVecEnv([lambda: env_wrapped])
+            print("📦 Wrapping Environment (Monitor)...", flush=True)
+            env = Monitor(env_raw)
             print("✅ Environment Wrapped.", flush=True)
             
             # 3. Finalize Model with Env

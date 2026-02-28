@@ -1,10 +1,11 @@
 import os
 import numpy as np
 import torch
+from stable_baselines3 import SAC
 import random
 import time
-import gym
-from gym import spaces
+import gymnasium as gym
+from gymnasium import spaces
 from collections import deque
 try:
     import cv2
@@ -17,7 +18,7 @@ try:
 except ImportError:
     import sys
     import glob
-    egg_file = '/home/tinkerspace/carla project/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg'
+    egg_file = '/workspace/carla_0.9.13/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg'
     if os.path.exists(egg_file):
         sys.path.append(egg_file)
     import carla
@@ -55,22 +56,26 @@ class CarlaSyncManager:
             make_queue(sensor.listen)
 
     def tick(self, timeout=2.0):
+        # HEARTBEAT: Log every tick if it starts taking too long
         self.frame = self.world.tick()
         data = [self._retrieve_data(q, timeout) for q in self._queues]
         return data
 
     def _retrieve_data(self, q, timeout):
         # Increased robustness: check frame numbers correctly
-        while True:
+        import time
+        start_wait = time.time()
+        while (time.time() - start_wait) < timeout:
             try:
-                data = q.get(timeout=timeout)
+                data = q.get(timeout=0.1) # Shorter get for responsiveness
                 # WorldSnapshot uses frame, sensors use frame
                 if hasattr(data, 'frame') and data.frame == self.frame:
                     return data
                 elif hasattr(data, 'frame') and data.frame > self.frame:
                     return data # Already past
-            except Exception:
-                return None
+            except:
+                time.sleep(0.01) # Yield
+        return None
 
     def cleanup(self):
         try:
@@ -104,14 +109,14 @@ class CarlaEnv(gym.Env):
         self.host = self.config.get("host", "0.0.0.0")
         self.port = self.config.get("port", 2000)
         self.town = self.config.get("map", "Town01")
-        self.fps = self.config.get("fps", 20)
+        self.fps = self.config.get("fps", 30)
         self.width = self.config.get("width", 128)
         self.height = self.config.get("height", 128)
         self.show_display = self.config.get("show_display", False)
         self.headless = not self.show_display # Inferred from display flag
         
-        # RL spaces: Single Input (BEV Grid)
-        self.observation_space = spaces.Box(low=0, high=255, shape=(1, 64, 64), dtype=np.uint8)
+        # RL spaces: Single Input (BEV Grid) Standard (H, W, C) for SB3 CnnPolicy
+        self.observation_space = spaces.Box(low=0, high=255, shape=(64, 64, 1), dtype=np.uint8)
         self.action_space = spaces.Box(low=-1.0, high=1.0, shape=(2,), dtype=np.float32)
         self.step_count = 0
         self.prev_steer = 0.0
@@ -156,7 +161,7 @@ class CarlaEnv(gym.Env):
         self.sync_manager = None
         self.obstacle_dist = 50.0
         self.safety_monitor = SafetyMonitor()
-        self.latest_semantic = np.zeros((1, 64, 64), dtype=np.uint8)
+        self.latest_semantic = np.zeros((64, 64, 1), dtype=np.uint8)
         self._stage_complete = False
         self.spectator = None
         
@@ -169,7 +174,15 @@ class CarlaEnv(gym.Env):
         self.pedestrian_collision = False
         self.last_red_light_id = None
 
-    def reset(self):
+    def reset(self, seed=None, options=None):
+        """
+        Resets the environment for a new episode.
+        """
+        super().reset(seed=seed)
+        if seed is not None:
+            random.seed(seed)
+            np.random.seed(seed)
+            torch.manual_seed(seed)
         print("\n🔄 reset() called", flush=True)
         print("🧹 Cleaning up actors...", flush=True)
         self._cleanup_actors()
@@ -272,7 +285,7 @@ class CarlaEnv(gym.Env):
         
         print("🏁 reset() returning obs", flush=True)
         self.collision_hist = [] # Clear history on reset
-        return self._get_obs()
+        return self._get_obs(), {}
 
     def _set_spectator_follow(self):
         """Moves the CARLA spectator to look at the ego-vehicle"""
@@ -300,8 +313,11 @@ class CarlaEnv(gym.Env):
             pass
 
     def step(self, action):
-        if self.step_count % 100 == 0:
-            print(f"👣 Step {self.step_count}", flush=True)
+        if self.step_count % 10 == 0:
+            print(f"💓 Heartbeat: Step {self.step_count}", flush=True)
+        elif self.step_count % 100 == 0:
+            print(f"👣 Normal Log: Step {self.step_count}", flush=True)
+        
         self.step_count += 1
         if self.vehicle is None:
             return self.reset(), 0, True, {}
@@ -351,7 +367,7 @@ class CarlaEnv(gym.Env):
         if self.config.get("enable_pedestrian_safety", True):
             front_hazard = False
             if hasattr(self, 'latest_semantic'):
-                sem = self.latest_semantic[0] # (64, 64) grid
+                sem = self.latest_semantic[:, :, 0] # (64, 64) grid
                 front_zone = sem[16:32, 28:35]
                 if np.any(front_zone == 0.5): # Pedestrian value
                     front_hazard = True
@@ -391,17 +407,18 @@ class CarlaEnv(gym.Env):
         info["total_interventions"] = self.safety_monitor.intervention_count
         
         # Termination conditions
-        done = bool(self.collision_hist) or (self.offroad_steps > 40)
+        terminated = bool(self.collision_hist)
+        truncated = (self.offroad_steps > 40)
         
         # Mastery-Backtrack has been disabled. Pedestrian collision applied -50 penalty and done=True.
                      
-        if self.offroad_steps > 40:
+        if truncated:
              print(f"🛑 EARLY RESET: Stuck off-road for {self.offroad_steps} steps.")        
         if info.get("reward_route", 0) > 0.9:
              self._stage_complete = True
 
         reward = float(np.nan_to_num(reward))
-        return obs, reward, done, info
+        return obs, reward, terminated, truncated, info
 
     def _setup_sensors(self):
         # Obstacle Detector (Simpler & Safer than LIDAR)
@@ -509,7 +526,8 @@ class CarlaEnv(gym.Env):
         # Apply mask
         labeled = labeled * mask
         
-        self.latest_semantic = (labeled[np.newaxis, :, :] * 255).astype(np.uint8) # (1, 64, 64)
+        # SB3 CnnPolicy expects (H, W, C) for the observation space
+        self.latest_semantic = (labeled[:, :, np.newaxis] * 255).astype(np.uint8) # (64, 64, 1)
         
     def _on_obstacle(self, event):
         if self.vehicle is None or not self.vehicle.is_alive: return 
@@ -517,7 +535,7 @@ class CarlaEnv(gym.Env):
         self.obstacle_dist = min(self.obstacle_dist, event.distance)
 
     def _get_obs(self, sensor_data=None):
-        # Local Semantic BEV Observation (1, 64, 64)
+        # Local Semantic BEV Observation (64, 64, 1)
         if sensor_data:
             # First sensor is semantic (index 0)
             if len(sensor_data) > 0 and sensor_data[0] is not None:
@@ -527,7 +545,7 @@ class CarlaEnv(gym.Env):
             if self.show_display and len(sensor_data) > 1 and sensor_data[1] is not None:
                 self._process_rgb_img(sensor_data[1])
 
-        semantic = getattr(self, "latest_semantic", np.zeros((1, 64, 64), dtype=np.uint8))
+        semantic = getattr(self, "latest_semantic", np.zeros((64, 64, 1), dtype=np.uint8))
         return semantic
 
     def _compute_reward(self):
@@ -668,7 +686,7 @@ class CarlaEnv(gym.Env):
         # BEV maps Road=1.0. We want to reward staying central on the road and penalize getting close to edges (0.0).
         r_spatial = 0.0
         if hasattr(self, 'latest_semantic'):
-            sem = self.latest_semantic[0]
+            sem = self.latest_semantic[:, :, 0]
             # Define "Immediate Forward Path": A wedge or rectangle in front of the car
             # Rows 16 to 31 (front 5m approx), Cols 24 to 40 (center ~5m wide)
             forward_path = sem[16:32, 24:40]
@@ -687,7 +705,7 @@ class CarlaEnv(gym.Env):
         # 1E. Pedestrian Safety Bonus/Penalty
         r_pedestrian = 0.0
         if hasattr(self, 'latest_semantic'):
-            sem = self.latest_semantic[0]
+            sem = self.latest_semantic[:, :, 0]
             # Detect close pedestrian (Value 0.5) in the BEV map
             # Central front area
             if np.any(sem[16:36, 20:44] == 0.5):
@@ -827,3 +845,39 @@ class CarlaEnv(gym.Env):
 
 def make_carla_env(config=None):
     return CarlaEnv(config)
+
+def get_sac_agent(env, device="cpu", tensorboard_log="./logs/training", debug=False):
+    """
+    Initializes the SAC agent for off-policy learning.
+    """
+    # Force CPU to bypass Blackwell (sm_120)/PyTorch compatibility issues
+    # Note: Modern Agent configuration for high-throughput training.
+    device = "cpu"
+    
+    # Using CnnPolicy since the input is now a 1x64x64 BEV Grid
+    learning_rate = 1e-3 if debug else 3e-4
+    
+    model = SAC(
+        "CnnPolicy", 
+        env, 
+        learning_rate=learning_rate, 
+        buffer_size=50000,
+        learning_starts=200,
+        batch_size=256 if not debug else 64,
+        ent_coef='auto',
+        train_freq=(1, 'episode') if debug else (10, 'step'),
+        gradient_steps=1 if debug else 5,
+        device=device,
+        verbose=1,
+        tensorboard_log=tensorboard_log
+    )
+    print("✅ SAC Constructor Complete.", flush=True)
+    return model
+
+def load_agent(path, env=None, device="cpu"):
+    """
+    Loads a trained SAC model.
+    """
+    if env:
+        return SAC.load(path, env=env, device=device)
+    return SAC.load(path, device=device)
